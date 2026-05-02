@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/commons-beanutils-1.9.4.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/commons-collections-3.2.2.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/commons-digester-2.1.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/commons-logging-1.2.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/commons-collections4-4.4.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/itext-2.1.7.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/jasperreports-6.20.0.jar"/>
+	<classpathentry kind="lib" path="/home/iria/Descargas/jasperreports-fonts-6.20.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
